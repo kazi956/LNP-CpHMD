@@ -1,0 +1,398 @@
+phbuilder : 
+phbuilder : WARNING - Found 'lambdagrouptypes.dat' in working dir, this overrides the default 
+phbuilder : 
+phbuilder : 
+phbuilder : ERROR - The GROMACS_DIR environment variable is not set, suggesting GROMACS wasn't properly 
+phbuilder :         sourced or loaded. Please make sure to source or module load the GROMACS constant-pH 
+phbuilder :         beta. 
+phbuilder : 
+phbuilder : 
+phbuilder : WARNING - Found 'lambdagrouptypes.dat' in working dir, this overrides the default 
+phbuilder : 
+phbuilder : Running gentopol... 
+phbuilder : Found 'charmm36-mar2019-cphmd.ff' in working dir, will not (again) copy from default 
+phbuilder : Found 'residuetypes.dat' in working dir, will not (again) copy from default 
+phbuilder : Did not find existing record of initial lambda values (phrecord.dat)... 
+phbuilder : Modifying structure file... 
+phbuilder : Choose what to do with residue MC3H-286 in chain  :
+phbuilder : 0. Keep current (static) protonation state
+phbuilder : 1. Make titratable (rename to MC3T), start in state 0 (q = +0.28)
+phbuilder : 2. Make titratable (rename to MC3T), start in state 1 (q = -0.72)
+phbuilder : 
+phbuilder : WARNING - Found 'lambdagrouptypes.dat' in working dir, this overrides the default 
+phbuilder : 
+phbuilder : Running gentopol... 
+phbuilder : Found 'charmm36-mar2019-cphmd.ff' in working dir, will not (again) copy from default 
+phbuilder : Found 'residuetypes.dat' in working dir, will not (again) copy from default 
+phbuilder : Did not find existing record of initial lambda values (phrecord.dat)... 
+phbuilder : Modifying structure file... 
+phbuilder : Choose what to do with residue MC3H-286 in chain  :
+phbuilder : 0. Keep current (static) protonation state
+phbuilder : 1. Make titratable (rename to MC3T), start in state 0 (q = +0.28)
+phbuilder : 2. Make titratable (rename to MC3T), start in state 1 (q = -0.72)
+phbuilder : selected 1
+
+phbuilder : writing lambda coordinates reference list (lambdareference.dat)... 
+phbuilder : Checking if every residue type is present in residuetypes.dat... 
+phbuilder : everything seems OK. 
+phbuilder : Recommended pdb2gmx command: 
+phbuilder : gmx pdb2gmx -f phset.pdb -o phprocessed.pdb -ff charmm36-mar2019-cphmd -water tip3p 
+phbuilder : -ignh 
+phbuilder : Choose whether to:
+phbuilder : 0. Do nothing
+phbuilder : 1. Run
+phbuilder : 2. Add additional flags (https://manual.gromacs.org/documentation/current/onlinehelp/gmx-pdb2gmx.html)
+phbuilder : selected 2
+
+phbuilder : Finished generating topology for constant-pH. 
+phbuilder : 
+phbuilder : WARNING - Found 'lambdagrouptypes.dat' in working dir, this overrides the default 
+phbuilder : 
+phbuilder : Running neutralize... 
+phbuilder : Getting the net-charge of the system (running grompp, this can take some time for larger 
+phbuilder : systems)... 
+phbuilder : Net-charge of system     = +1.00 
+phbuilder : Specified ion concentration of 0.15 mol/L corresponds to 19 (additional) ions for given 
+phbuilder : solvent volume 
+phbuilder : Will add 9 positive (NA) and 10 negative (CL) ions... 
+phbuilder : Total charge to be added = -1.00 
+             :-) GROMACS - gmx genion, 2021-beta1-dev-UNCHECKED (-:
+
+                            GROMACS is written by:
+     Andrey Alekseenko              Emile Apol              Rossen Apostolov     
+         Paul Bauer           Herman J.C. Berendsen           Par Bjelkmar       
+       Christian Blau           Viacheslav Bolnykh             Kevin Boyd        
+     Aldert van Buuren           Rudi van Drunen             Anton Feenstra      
+         Alan Gray               Gerrit Groenhof             Anca Hamuraru       
+     Vincent Hindriksen          M. Eric Irrgang            Aleksei Iupinov      
+     Christoph Junghans             Joe Jordan            Dimitrios Karkoulis    
+        Peter Kasson                Jiri Kraus              Carsten Kutzner      
+        Per Larsson              Justin A. Lemkul            Viveca Lindahl      
+      Magnus Lundborg             Erik Marklund               Pascal Merz        
+     Pieter Meulenhoff            Teemu Murtola               Szilard Pall       
+        Sander Pronk              Roland Schulz              Michael Shirts      
+      Alexey Shvetsov             Alfons Sijbers             Peter Tieleman      
+        Jon Vincent              Teemu Virolainen          Christian Wennberg    
+        Maarten Wolf              Artem Zhmurov       
+                           and the project leaders:
+        Mark Abraham, Berk Hess, Erik Lindahl, and David van der Spoel
+
+Copyright (c) 1991-2000, University of Groningen, The Netherlands.
+Copyright (c) 2001-2019, The GROMACS development team at
+Uppsala University, Stockholm University and
+the Royal Institute of Technology, Sweden.
+check out http://www.gromacs.org for more information.
+
+GROMACS is free software; you can redistribute it and/or modify it
+under the terms of the GNU Lesser General Public License
+as published by the Free Software Foundation; either version 2.1
+of the License, or (at your option) any later version.
+
+GROMACS:      gmx genion, version 2021-beta1-dev-UNCHECKED
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/khossain/Desktop/gmx_insertMol_LNPs_short_siRNA/CpHMD/parametrize_DLMCH/parameterize_using_pka9.47
+Command line:
+  gmx genion -s ions.tpr -o phions.pdb -p topol.top -pname NA -nname CL -np 9 -nn 10 -rmin 1.5
+
+Reading file ions.tpr, VERSION 2021-beta1-dev-UNCHECKED (single precision)
+Reading file ions.tpr, VERSION 2021-beta1-dev-UNCHECKED (single precision)
+Group     0 (         System) has 20169 elements
+Group     1 (          Lipid) has   126 elements
+Group     2 (           MC3T) has   126 elements
+Group     3 (          Water) has 20043 elements
+Group     4 (            SOL) has 20043 elements
+Group     5 (      non-Water) has   126 elements
+Select a group: Number of (3-atomic) solvent molecules: 6681
+
+Back Off! I just backed up topol.top to ./#topol.top.2#
+Using random seed -8464522.
+Replacing solvent molecule 597 (atom 1917) with NA
+Replacing solvent molecule 5951 (atom 17979) with NA
+Replacing solvent molecule 2080 (atom 6366) with NA
+Replacing solvent molecule 1344 (atom 4158) with NA
+Replacing solvent molecule 1491 (atom 4599) with NA
+Replacing solvent molecule 3347 (atom 10167) with NA
+Replacing solvent molecule 6316 (atom 19074) with NA
+Replacing solvent molecule 4053 (atom 12285) with NA
+Replacing solvent molecule 4286 (atom 12984) with NA
+Replacing solvent molecule 1819 (atom 5583) with CL
+Replacing solvent molecule 4417 (atom 13377) with CL
+Replacing solvent molecule 5230 (atom 15816) with CL
+Replacing solvent molecule 6407 (atom 19347) with CL
+Replacing solvent molecule 5702 (atom 17232) with CL
+Replacing solvent molecule 2664 (atom 8118) with CL
+Replacing solvent molecule 1700 (atom 5226) with CL
+Replacing solvent molecule 2325 (atom 7101) with CL
+Replacing solvent molecule 485 (atom 1581) with CL
+Replacing solvent molecule 3488 (atom 10590) with CL
+
+
+GROMACS reminds you: "Teaching quantum computing is like teaching computer science at Hogwarts." (Thomas Sterling, ISC2018 keynote)
+
+Will try to add 9 NA ions and 10 CL ions.
+Select a continuous group of solvent molecules
+Selected 4: 'SOL'
+
+Processing topology
+Replacing 19 solute molecules in topology file (topol.top)  by 9 NA and 10 CL ions.
+phbuilder : Finished adding ions 
+phbuilder : Will add 1 buffer(s) (user), allowing a max charge fluctuation of ±0.5... 
+             :-) GROMACS - gmx grompp, 2021-beta1-dev-UNCHECKED (-:
+
+                            GROMACS is written by:
+     Andrey Alekseenko              Emile Apol              Rossen Apostolov     
+         Paul Bauer           Herman J.C. Berendsen           Par Bjelkmar       
+       Christian Blau           Viacheslav Bolnykh             Kevin Boyd        
+     Aldert van Buuren           Rudi van Drunen             Anton Feenstra      
+         Alan Gray               Gerrit Groenhof             Anca Hamuraru       
+     Vincent Hindriksen          M. Eric Irrgang            Aleksei Iupinov      
+     Christoph Junghans             Joe Jordan            Dimitrios Karkoulis    
+        Peter Kasson                Jiri Kraus              Carsten Kutzner      
+        Per Larsson              Justin A. Lemkul            Viveca Lindahl      
+      Magnus Lundborg             Erik Marklund               Pascal Merz        
+     Pieter Meulenhoff            Teemu Murtola               Szilard Pall       
+        Sander Pronk              Roland Schulz              Michael Shirts      
+      Alexey Shvetsov             Alfons Sijbers             Peter Tieleman      
+        Jon Vincent              Teemu Virolainen          Christian Wennberg    
+        Maarten Wolf              Artem Zhmurov       
+                           and the project leaders:
+        Mark Abraham, Berk Hess, Erik Lindahl, and David van der Spoel
+
+Copyright (c) 1991-2000, University of Groningen, The Netherlands.
+Copyright (c) 2001-2019, The GROMACS development team at
+Uppsala University, Stockholm University and
+the Royal Institute of Technology, Sweden.
+check out http://www.gromacs.org for more information.
+
+GROMACS is free software; you can redistribute it and/or modify it
+under the terms of the GNU Lesser General Public License
+as published by the Free Software Foundation; either version 2.1
+of the License, or (at your option) any later version.
+
+GROMACS:      gmx grompp, version 2021-beta1-dev-UNCHECKED
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/khossain/Desktop/gmx_insertMol_LNPs_short_siRNA/CpHMD/parametrize_DLMCH/parameterize_using_pka9.47
+Command line:
+  gmx grompp -f buffers.mdp -c phions.pdb -p topol.top -o buffers.tpr -maxwarn 0
+
+
+NOTE 1 [file buffers.mdp]:
+  For a correct single-point energy evaluation with nsteps = 0, use
+  continuation = yes to avoid constraining the input coordinates.
+
+Generating 1-4 interactions: fudge = 1
+Number of degrees of freedom in T-Coupling group rest is 40404.00
+
+NOTE 2 [file buffers.mdp]:
+  NVE simulation with an initial temperature of zero: will use a Verlet
+  buffer of 10%. Check your energy drift!
+
+
+NOTE 3 [file buffers.mdp]:
+  You are using a plain Coulomb cut-off, which might produce artifacts.
+  You might want to consider using PME electrostatics.
+
+
+
+There were 3 notes
+
+GROMACS reminds you: "It's Bicycle Repair Man !" (Monty Python)
+
+Setting the LD random seed to -1359086481
+
+Generated 102733 of the 102831 non-bonded parameter combinations
+
+Generated 67146 of the 102831 1-4 parameter combinations
+
+Excluding 3 bonded neighbours molecule type 'Lipid'
+
+Excluding 2 bonded neighbours molecule type 'SOL'
+
+Excluding 1 bonded neighbours molecule type 'NA'
+
+Excluding 1 bonded neighbours molecule type 'CL'
+Analysing residue names:
+There are:     1      Lipid residues
+There are:  6662      Water residues
+There are:    19        Ion residues
+Analysing residues not classified as Protein/DNA/RNA/Water and splitting into groups...
+Analysing residues not classified as Protein/DNA/RNA/Water and splitting into groups...
+
+This run will generate roughly 2 Mb of data
+             :-) GROMACS - gmx genion, 2021-beta1-dev-UNCHECKED (-:
+
+                            GROMACS is written by:
+     Andrey Alekseenko              Emile Apol              Rossen Apostolov     
+         Paul Bauer           Herman J.C. Berendsen           Par Bjelkmar       
+       Christian Blau           Viacheslav Bolnykh             Kevin Boyd        
+     Aldert van Buuren           Rudi van Drunen             Anton Feenstra      
+         Alan Gray               Gerrit Groenhof             Anca Hamuraru       
+     Vincent Hindriksen          M. Eric Irrgang            Aleksei Iupinov      
+     Christoph Junghans             Joe Jordan            Dimitrios Karkoulis    
+        Peter Kasson                Jiri Kraus              Carsten Kutzner      
+        Per Larsson              Justin A. Lemkul            Viveca Lindahl      
+      Magnus Lundborg             Erik Marklund               Pascal Merz        
+     Pieter Meulenhoff            Teemu Murtola               Szilard Pall       
+        Sander Pronk              Roland Schulz              Michael Shirts      
+      Alexey Shvetsov             Alfons Sijbers             Peter Tieleman      
+        Jon Vincent              Teemu Virolainen          Christian Wennberg    
+        Maarten Wolf              Artem Zhmurov       
+                           and the project leaders:
+        Mark Abraham, Berk Hess, Erik Lindahl, and David van der Spoel
+
+Copyright (c) 1991-2000, University of Groningen, The Netherlands.
+Copyright (c) 2001-2019, The GROMACS development team at
+Uppsala University, Stockholm University and
+the Royal Institute of Technology, Sweden.
+check out http://www.gromacs.org for more information.
+
+GROMACS is free software; you can redistribute it and/or modify it
+under the terms of the GNU Lesser General Public License
+as published by the Free Software Foundation; either version 2.1
+of the License, or (at your option) any later version.
+
+GROMACS:      gmx genion, version 2021-beta1-dev-UNCHECKED
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/khossain/Desktop/gmx_insertMol_LNPs_short_siRNA/CpHMD/parametrize_DLMCH/parameterize_using_pka9.47
+Command line:
+  gmx genion -s buffers.tpr -o phneutral.pdb -p topol.top -pname BUF -np 1 -rmin 1.5
+
+Reading file buffers.tpr, VERSION 2021-beta1-dev-UNCHECKED (single precision)
+Reading file buffers.tpr, VERSION 2021-beta1-dev-UNCHECKED (single precision)
+Group     0 (         System) has 20131 elements
+Group     1 (          Lipid) has   126 elements
+Group     2 (           MC3T) has   126 elements
+Group     3 (             NA) has     9 elements
+Group     4 (             CL) has    10 elements
+Group     5 (          Water) has 19986 elements
+Group     6 (            SOL) has 19986 elements
+Group     7 (      non-Water) has   145 elements
+Group     8 (            Ion) has    19 elements
+Group     9 (           MC3T) has   126 elements
+Group    10 (             NA) has     9 elements
+Group    11 (             CL) has    10 elements
+Group    12 ( Water_and_ions) has 20005 elements
+Select a group: Number of (3-atomic) solvent molecules: 6662
+
+Back Off! I just backed up topol.top to ./#topol.top.3#
+Using random seed -805832260.
+Replacing solvent molecule 6085 (atom 18381) with BUF
+
+
+GROMACS reminds you: "It's Bicycle Repair Man !" (Monty Python)
+
+Will try to add 1 BUF ions and 0 CL ions.
+Select a continuous group of solvent molecules
+Selected 6: 'SOL'
+
+Processing topology
+Replacing 1 solute molecules in topology file (topol.top)  by 1 BUF and 0 CL ions.
+phbuilder : Finished adding buffers 
+phbuilder : Checking whether everything was successful:
+ 
+phbuilder : Detected correct number of positive ions (9) - check 
+phbuilder : Detected correct number of negative ions (10) - check 
+phbuilder : Detected correct number of buffers (1) - check 
+phbuilder : 9 NA and 10 CL in phneutral.pdb corresponds to a concentration of 0.158 mol/L for given 
+phbuilder : solvent volume... 
+phbuilder : Getting the net-charge of the system (running grompp, this can take some time for larger 
+phbuilder : systems)... 
+phbuilder : Output system (phneutral.pdb) is neutral at cpHMD (net-charge = +0.00) - check 
+phbuilder : Finished phbuilder neutralize. 
+phbuilder : 
+phbuilder : WARNING - Found 'lambdagrouptypes.dat' in working dir, this overrides the default 
+phbuilder : 
+phbuilder : Running genparams... 
+phbuilder : Wrote a generic EM.mdp file (for energy minimization)... 
+phbuilder : Wrote a generic NPT.mdp file (for temperature coupling)... 
+phbuilder : Wrote a generic NVT.mdp file (for pressure coupling)... 
+phbuilder : Wrote a generic MD.mdp file (for production)... 
+phbuilder : 
+phbuilder : WARNING - Although the generated .mdp files should mostly be fine, it is up to the user to verify 
+phbuilder :           that the (non-CpHMD part of the) generated .mdp file(s) is suitable for their particular 
+phbuilder :           system (e.g. you might want to use semi-isotropic pressure coupling when simulating a 
+phbuilder :           membrane protein etc). 
+phbuilder : 
+phbuilder : No .ndx file was specified. Creating a generic index.ndx file... 
+            :-) GROMACS - gmx make_ndx, 2021-beta1-dev-UNCHECKED (-:
+
+                            GROMACS is written by:
+     Andrey Alekseenko              Emile Apol              Rossen Apostolov     
+         Paul Bauer           Herman J.C. Berendsen           Par Bjelkmar       
+       Christian Blau           Viacheslav Bolnykh             Kevin Boyd        
+     Aldert van Buuren           Rudi van Drunen             Anton Feenstra      
+         Alan Gray               Gerrit Groenhof             Anca Hamuraru       
+     Vincent Hindriksen          M. Eric Irrgang            Aleksei Iupinov      
+     Christoph Junghans             Joe Jordan            Dimitrios Karkoulis    
+        Peter Kasson                Jiri Kraus              Carsten Kutzner      
+        Per Larsson              Justin A. Lemkul            Viveca Lindahl      
+      Magnus Lundborg             Erik Marklund               Pascal Merz        
+     Pieter Meulenhoff            Teemu Murtola               Szilard Pall       
+        Sander Pronk              Roland Schulz              Michael Shirts      
+      Alexey Shvetsov             Alfons Sijbers             Peter Tieleman      
+        Jon Vincent              Teemu Virolainen          Christian Wennberg    
+        Maarten Wolf              Artem Zhmurov       
+                           and the project leaders:
+        Mark Abraham, Berk Hess, Erik Lindahl, and David van der Spoel
+
+Copyright (c) 1991-2000, University of Groningen, The Netherlands.
+Copyright (c) 2001-2019, The GROMACS development team at
+Uppsala University, Stockholm University and
+the Royal Institute of Technology, Sweden.
+check out http://www.gromacs.org for more information.
+
+GROMACS is free software; you can redistribute it and/or modify it
+under the terms of the GNU Lesser General Public License
+as published by the Free Software Foundation; either version 2.1
+of the License, or (at your option) any later version.
+
+GROMACS:      gmx make_ndx, version 2021-beta1-dev-UNCHECKED
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/khossain/Desktop/gmx_insertMol_LNPs_short_siRNA/CpHMD/parametrize_DLMCH/parameterize_using_pka9.47
+Command line:
+  gmx make_ndx -f phneutral.pdb
+
+
+Reading structure file
+
+GROMACS reminds you: "O My God, They Killed Kenny !" (South Park)
+
+Going to read 0 old index file(s)
+Analysing residue names:
+There are:     1      Lipid residues
+There are:  6661      Water residues
+There are:    20        Ion residues
+Analysing residues not classified as Protein/DNA/RNA/Water and splitting into groups...
+Analysing residues not classified as Protein/DNA/RNA/Water and splitting into groups...
+
+  0 System              : 20129 atoms
+  1 Lipid               :   126 atoms
+  2 MC3T                :   126 atoms
+  3 BUF                 :     1 atoms
+  4 NA                  :     9 atoms
+  5 CL                  :    10 atoms
+  6 Water               : 19983 atoms
+  7 SOL                 : 19983 atoms
+  8 non-Water           :   146 atoms
+  9 Ion                 :    20 atoms
+ 10 MC3T                :   126 atoms
+ 11 BUF                 :     1 atoms
+ 12 NA                  :     9 atoms
+ 13 CL                  :    10 atoms
+ 14 Water_and_ions      : 20003 atoms
+
+ nr : group      '!': not  'name' nr name   'splitch' nr    Enter: list groups
+ 'a': atom       '&': and  'del' nr         'splitres' nr   'l': list residues
+ 't': atom type  '|': or   'keep' nr        'splitat' nr    'h': help
+ 'r': residue              'res' nr         'chain' char
+ "name": group             'case': case sensitive           'q': save and quit
+ 'ri': residue index
+
+> 
+phbuilder : Finished phbuilder genparams. Please check the parameters in the generated .mdp files. 
+phbuilder : If this software contributed to your research, please cite 
+phbuilder : https://doi.org/10.1021/acs.jcim.3c01313. 
